@@ -1,22 +1,39 @@
-# Sai Kiran Kumar Nalla, PhD
+## Profile
 
-**Medical imaging · physics-AI · simulation.** PhD in medical imaging and radiophysics (Université de Toulouse, 2026),
-École polytechnique alumnus. I build simulators with known ground truth, numerical CFD pipelines, and physics-informed
-surrogates. Based in Toulouse, France, open to R&D, imaging and AI roles.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=saikirankumarnalla"><img src="https://www.gitskins.com/api/section/hero?username=saikirankumarnalla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64895527%3Fv%3D4" alt="saikirankumarnalla hero visual" /></a>
+</p>
 
-## Featured projects
+**Sai Kiran Kumar Nalla** · Frontend or full-stack engineer
 
-| Project | What it is |
-|---|---|
-| [**cassoulet-sim**](https://github.com/SaiKiranKumarNalla/cassoulet-sim) | Open-source physics-based 3D PET simulator (Python, CUDA/PyTorch) validated against clinical scanners at two hospitals |
-| [**hemoflow-bench**](https://github.com/SaiKiranKumarNalla/hemoflow-bench) · [live explorer](https://saikirankumarnalla.github.io/hemoflow-bench/) | Nondimensional 2D multi-fidelity CFD library and 1,139-run corpus for red-blood-cell microfluidic suspensions |
-| [**auv-hull-surrogate**](https://github.com/SaiKiranKumarNalla/auv-hull-surrogate) | Automated OpenFOAM CFD pipeline, REMUS 100 6-DOF validation, and physics-AI surrogate benchmark for underwater-vehicle hull design |
-| [**tenglish-lm**](https://github.com/SaiKiranKumarNalla/tenglish-lm) | Tokenizer benchmark and lossless spelling-robust tokenization (`phonokey`) for romanized Telugu |
+## About
 
-## Toolbox
-Python · PyTorch · NumPy/SciPy · OpenFOAM · FEniCSx · PET/CT physics and reconstruction (OSEM/BSREM) · DICOM ·
-FastAPI · React/TypeScript · 3D printing and CAD
+Building useful things and learning in public.
+
+- 👥 **0** followers · **2** following
+
+## Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) `Jupyter Notebook` ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) `PowerShell`
+
+## Signals
+
+<table>
+<tr><td align="center"><b>9</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>607</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Projects
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=saikirankumarnalla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64895527%3Fv%3D4" alt="saikirankumarnalla projects visual" />
+</p>
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/sai-kiran-kumar-nalla-3a325314a/) · [Portfolio](https://saikirankumarnalla.github.io) ·
-[Google Scholar](https://scholar.google.com/citations?user=vwCkGDgAAAAJ) · saikirankumarnalla@gmail.com
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=saikirankumarnalla&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64895527%3Fv%3D4" alt="saikirankumarnalla social visual" />
+</p>
+
+<a href="https://github.com/saikirankumarnalla">GitHub</a>
+
+<p align="center"><sub>Sai Kiran Kumar Nalla · <a href="https://www.gitskins.com/readme-generator?template=community-mani-developer-portfolio-pz5g">Mani Developer Portfolio</a> template by <a href="https://www.gitskins.com/creators/tylerderdan1">@tylerderdan1</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=saikirankumarnalla">GitSkins</a></sub></p>
