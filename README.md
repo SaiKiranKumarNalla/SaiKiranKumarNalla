@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://saikirankumarnalla.github.io"><img src="https://www.gitskins.com/api/section/hero?username=saikirankumarnalla&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64895527%3Fv%3D4" alt="Sai Kiran Kumar Nalla — GitSkins hero visual" /></a>
+  <a href="https://saikirankumarnalla.github.io"><img src="https://www.gitskins.com/api/section/hero?username=saikirankumarnalla&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F64895527%3Fv%3D4" alt="Sai Kiran Kumar Nalla, GitSkins hero visual" /></a>
 </p>
 
 <h2 align="center">Sai Kiran Kumar Nalla, PhD</h2>
@@ -27,9 +27,9 @@
 
 ## About
 
-I build physics-based simulators with known ground truth — spanning **3D clinical PET/CT reconstruction**,
-**multiphase microfluidic CFD**, and **underwater-vehicle aerodynamics &amp; 6-DOF dynamics** — alongside
-physics-informed ML surrogates and domain-specific tokenization benchmarks.
+I build physics-based simulators with known ground truth spanning **3D clinical PET/CT reconstruction**,
+**multiphase microfluidic CFD**, and **underwater-vehicle aerodynamics &amp; 6-DOF dynamics**. Alongside them,
+I develop physics-informed ML surrogates and domain-specific tokenization benchmarks.
 
 ---
 
@@ -38,7 +38,7 @@ physics-informed ML surrogates and domain-specific tokenization benchmarks.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/cassoulet-sim">cassoulet-sim</a> — 3D PET Scanner Simulator</h3>
+      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/cassoulet-sim">cassoulet-sim</a>: 3D PET Scanner Simulator</h3>
       <p align="center">
         <a href="https://github.com/SaiKiranKumarNalla/cassoulet-sim">
           <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/cassoulet-sim/main/docs/source/_static/evidence/sim_chain.png" alt="CASSOULET 3D PET simulation chain vs clinical measurement" width="100%" />
@@ -51,12 +51,12 @@ physics-informed ML surrogates and domain-specific tokenization benchmarks.
       </p>
       <p>
         Open-source physics-based 3D PET simulator with known ground truth (GE Discovery MI, Omni Legend, Quadra),
-        BSREM/OSEM reconstruction, and CT-derived lesion tools — validated against physical phantoms at two hospitals
+        BSREM/OSEM reconstruction, and CT-derived lesion tools. Validated against physical phantoms at two hospitals
         (<strong>−2.2 to −2.9%</strong> recovery bias across 576 comparisons).
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/hemoflow-bench">hemoflow-bench</a> — Microfluidic RBC Flow</h3>
+      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/hemoflow-bench">hemoflow-bench</a>: Microfluidic RBC Flow</h3>
       <p align="center">
         <a href="https://saikirankumarnalla.github.io/hemoflow-bench/">
           <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/hemoflow-bench/main/docs/animations/anim01_particles_G4.gif" alt="hemoflow 2D shear-stress particle advection in a symmetric bifurcation" width="100%" />
@@ -76,7 +76,7 @@ physics-informed ML surrogates and domain-specific tokenization benchmarks.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/auv-hull-surrogate">auv-hull-surrogate</a> — AUV CFD &amp; Physics-AI</h3>
+      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/auv-hull-surrogate">auv-hull-surrogate</a>: AUV CFD &amp; Physics-AI</h3>
       <p align="center">
         <a href="https://github.com/SaiKiranKumarNalla/auv-hull-surrogate">
           <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/auv-hull-surrogate/main/results/pilot/flow_front_Re3e6.gif" alt="OpenFOAM RANS flow past an AUV hull at Re 3e6" width="100%" />
@@ -94,7 +94,7 @@ physics-informed ML surrogates and domain-specific tokenization benchmarks.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/tenglish-lm">tenglish-lm</a> — Romanized Telugu NLP</h3>
+      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/tenglish-lm">tenglish-lm</a>: Romanized Telugu NLP</h3>
       <p align="center">
         <a href="https://github.com/SaiKiranKumarNalla/tenglish-lm">
           <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/tenglish-lm/main/docs/plots/tokbench_open_v1_tradeoff.png" alt="Tokenization cost vs spelling robustness trade-off on romanized Telugu" width="100%" />
