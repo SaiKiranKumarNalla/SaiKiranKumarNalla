@@ -37,6 +37,27 @@ I develop physics-informed ML surrogates and domain-specific tokenization benchm
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/TheraTrace">TheraTrace</a>: AI Eligibility for PSMA Radioligand Therapy</h3>
+      <p align="center">
+        <a href="https://github.com/SaiKiranKumarNalla/TheraTrace">
+          <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/TheraTrace/main/preprint/graphical_abstract.png" alt="TheraTrace graphical abstract" width="100%" />
+        </a>
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/PSMA%20%7C%20FDG-PET%2FCT-0284C7?style=flat-square" alt="PSMA FDG PET/CT" />
+        <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square" alt="MIT" />
+      </p>
+      <p>
+        Decision-level audit of an automated PSMA/FDG PET/CT pipeline for [¹⁷⁷Lu]Lu-PSMA therapy on 100 DEEP-PSMA patients.
+        AI outlines matched experts closely (median Dice <strong>0.96 / 0.94</strong>), yet <strong>34/100</strong> patients
+        received at least one changed eligibility decision, and a vision–language model reviewer (MedGemma) did not detect them better than chance.
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/cassoulet-sim">cassoulet-sim</a>: 3D PET Scanner Simulator</h3>
       <p align="center">
