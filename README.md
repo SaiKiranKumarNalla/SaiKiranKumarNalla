@@ -41,7 +41,7 @@ I develop physics-informed ML surrogates and domain-specific tokenization benchm
       <h3 align="center"><a href="https://github.com/SaiKiranKumarNalla/TheraTrace">TheraTrace</a>: AI Eligibility for PSMA Radioligand Therapy</h3>
       <p align="center">
         <a href="https://github.com/SaiKiranKumarNalla/TheraTrace">
-          <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/TheraTrace/main/preprint/graphical_abstract.png" alt="TheraTrace graphical abstract" width="100%" />
+          <img src="https://raw.githubusercontent.com/SaiKiranKumarNalla/TheraTrace/main/docs/figures/graphical_abstract.png" alt="TheraTrace graphical abstract" width="100%" />
         </a>
       </p>
       <p align="center">
